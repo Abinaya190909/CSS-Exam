@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax Scrolling</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .parallax-section {
+            height: 100vh;
+            background-image: url('srce.jpeg');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .content-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="content-section" style="background-color: #f4f4f4;">
+        <h2>Welcome</h2>
+        <p>Sardar Raja College of Engineering</p>
+    </div>
+
+    <div class="parallax-section">
+        Parallax Background
+    </div>
+
+    <div class="content-section" style="background-color: #eaeaea;">
+        <h2>More Content</h2>
+        <p>Love and Serve Mankind through Education.</p>
+    </div>
+
+</body>
+
+</html>
